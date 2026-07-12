@@ -1,6 +1,5 @@
-# pradousopessoal
-prado
-## 🚀 Tecnologias
+
+## Back-end Developer • Lua • Node.js • SQL • FiveM Development
 
 <div align="center">
 
